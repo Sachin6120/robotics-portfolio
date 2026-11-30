@@ -9,8 +9,8 @@ A Next.js portfolio showcasing **simulation-validated robotics engineering case 
 
 | Project | Engineering focus | Evidence and scope |
 | --- | --- | --- |
+| [Safe Physical AI Manipulation — UR5e Research Testbed](https://github.com/Sachin6120/ur5e-robotiq-pickplace) | Perception-guided manipulation and separate synthetic action-chunk execution with geometric validation | 93.95% mean sampled reference-acceleration reduction across three integrated pairs; 33 qualified Gazebo runs; 38–50% lower median offline geometric-filter latency. [Experimental evidence](https://github.com/Sachin6120/ur5e-robotiq-pickplace/tree/main/docs/chunk_safety/evidence). |
 | [Unitree G1 — Contact-Aware Whole-Body Control](https://github.com/Sachin6120/g1-contact-aware-whole-body-control) | Hierarchical QP, torque-continuous controller handoff, contact transition | Live handoff command step 0.8000 N·m (limit 1.0); 33/33 contact-reload cases **offline**. No qualified live reload or hardware execution. |
-| [UR5e — Perception-Guided Pick & Place](https://github.com/Sachin6120/ur5e-robotiq-pickplace) | RGB-D perception, TF2, MoveIt 2, PlanningScene, ros2_control | Four simulation pose cases passed; worst reported perception error 1.613 mm. |
 | [Predictive Dynamic-Obstacle Navigation](https://github.com/Sachin6120/predictive-dynamic-obstacle-navigation) | Kalman obstacle tracking, Nav2 MPPI, predictive costmap | Repository reports 448 simulated trials across 46 condition groups. |
 | [Unitree G1 — Robust PPO Locomotion](https://github.com/Sachin6120/isaaclab-g1-robust-locomotion) | Isaac Lab, RSL-RL PPO, disturbance robustness | At held-out 1.5 m/s push, baseline fall rate 39.84% versus domain-randomized policy 13.28%, in simulation. |
 

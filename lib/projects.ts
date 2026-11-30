@@ -36,6 +36,26 @@ export interface SecondaryProject {
 
 export const featuredProjects: FeaturedProject[] = [
   {
+    slug: 'ur5e',
+    title: 'Safe Physical AI Manipulation — UR5e Research Testbed',
+    tagline: 'Perception-guided manipulation · synthetic action chunks',
+    summary:
+      'Two simulation research tracks: RGB-D pick and place, and synthetic action-chunk execution with seam smoothing, geometric validation and active-tail fallback.',
+    scope: 'Simulation only · separate qualified tracks · no hardware',
+    media: {
+      src: '/ur5e/ur5e_safety_zone.png',
+      alt: 'RViz illustration of UR5e geometric link capsules and a virtual keep-out zone',
+      caption: 'Illustrative RViz model · measured results in the case study',
+    },
+    tech: ['ROS 2 Jazzy', 'Gazebo Harmonic', 'MoveIt 2', 'ros2_control', 'Python', 'C++'],
+    metrics: [
+      { value: '93.95%', label: 'Mean sampled reference-acceleration reduction' },
+      { value: '33 runs', label: 'Qualified across three Gazebo campaigns' },
+    ],
+    href: '/projects/ur5e',
+    github: 'https://github.com/Sachin6120/ur5e-robotiq-pickplace',
+  },
+  {
     slug: 'g1-contact-aware-control',
     title: 'Unitree G1 — Contact-Aware Whole-Body Control',
     tagline: 'Whole-Body Control · Hierarchical QP · Isaac Sim',
@@ -54,26 +74,6 @@ export const featuredProjects: FeaturedProject[] = [
     ],
     href: '/projects/g1-contact-aware-control',
     github: 'https://github.com/Sachin6120/g1-contact-aware-whole-body-control',
-  },
-  {
-    slug: 'ur5e',
-    title: 'UR5e — Perception-Guided Pick & Place',
-    tagline: 'ROS 2 · MoveIt 2 · Gazebo',
-    summary:
-      'RGB-D object pose estimation, deterministic pregrasp selection and MoveIt 2 motion planning, validated through repeatable simulation experiments across four planar pose cases.',
-    scope: 'Simulation only · ROS 2 Jazzy / Gazebo Harmonic',
-    media: {
-      src: '/ur5e-demo-poster.jpg',
-      alt: 'UR5e Gazebo simulation demo poster for perception-guided pick and place',
-      caption: 'UR5e simulation demo · four pose cases validated separately',
-    },
-    tech: ['ROS 2 Jazzy', 'Gazebo Harmonic', 'MoveIt 2', 'ros2_control', 'OpenCV', 'TF2'],
-    metrics: [
-      { value: '4 / 4', label: 'Validated pose cases' },
-      { value: '≤ 1.613 mm', label: 'Worst perception error' },
-    ],
-    href: '/projects/ur5e',
-    github: 'https://github.com/Sachin6120/ur5e-robotiq-pickplace',
   },
   {
     slug: 'predictive-dynamic-obstacle-navigation',

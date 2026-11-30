@@ -22,7 +22,7 @@ const focusAreas = [
   {
     icon: Boxes,
     title: 'Robot manipulation',
-    text: 'Perception-guided pick-and-place in ROS 2 with MoveIt 2, and learned pick-and-lift policies for a Franka Panda in Isaac Lab.',
+    text: 'Perception-guided UR5e pick and place plus synthetic action-chunk validation, alongside learned pick-and-lift policies for a Franka Panda in Isaac Lab.',
   },
   {
     icon: Cpu,
@@ -116,7 +116,7 @@ export function PortfolioHome() {
         <p className="max-w-2xl text-pretty text-sm leading-relaxed text-muted-foreground md:text-base">
           I develop robot control, manipulation, navigation and learning systems using ROS 2, Isaac Sim / Isaac Lab
           and Gazebo. The featured work includes a live-verified torque-continuous humanoid controller handoff,
-          four simulation-validated UR5e pose cases, and a controlled G1 disturbance-recovery benchmark.
+          the two-track UR5e research testbed, and a controlled G1 disturbance-recovery benchmark.
           Evidence is labeled by verification scope; none of these projects claims physical-hardware validation.
         </p>
 
@@ -160,7 +160,7 @@ export function PortfolioHome() {
               Simulation-validated robotics case studies.
             </h2>
             <p className="max-w-2xl leading-relaxed text-muted-foreground">
-              Humanoid whole-body control, perception-guided manipulation, predictive navigation and robust
+              Perception-guided manipulation, synthetic action-chunk validation, humanoid control, predictive navigation and robust
               locomotion learning. Each card reports measured results with the scope they were measured in.
             </p>
           </div>
